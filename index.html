@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rula Nayf — Software Engineer & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__row">
+      <a href="#home" class="logo">Rula<span>.</span>dev</a>
+      <nav class="nav__links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION with split layout -->
+    <section id="home" class="hero">
+      <canvas id="fx"></canvas>
+      <div class="container hero__wrapper">
+        <div class="hero__content">
+          <p class="hero__greeting">Hi there 👋 I'm</p>
+          <h1 class="hero__title">Rula Nayf</h1>
+          <p class="hero__role">Software Engineer & Developer</p>
+          <p class="hero__tagline">
+            Civilingenjör i mjukvaruteknik, interested in backend, frontend,
+            data-intensive systems and modern web.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#contact">Hire Me</a>
+            <a class="btn btn--secondary" href="#projects">View Projects</a>
+          </div>
+        </div>
+        <div class="hero__avatar">
+          <div class="avatar-circle">
+            <img src="assets/avatar.png" alt="Rula Nayf Avatar" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section__title"><span class="accent-bar"></span>About</h2>
+        <div class="about__content">
+          <p class="about__text">
+            I'm a software engineering student (Civilingenjör i mjukvaruteknik) who enjoys building polished user experiences,
+            clean architectures, and scalable backends. I learn fast, ship fast, and love collaborating on challenging projects
+            that push the boundaries of technology.
+          </p>
+          <div class="skills">
+            <h3 class="skills__title">Tech Stack</h3>
+            <ul class="skills__grid">
+              <li>Python</li>
+              <li>Java</li>
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>C++</li>
+              <li>Go (basic)</li>
+              <li>SQL</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Vue</li>
+              <li>Nuxt</li>
+              <li>FastAPI</li>
+              <li>MLflow</li>
+              <li>NumPy</li>
+              <li>Pandas</li>
+              <li>Git</li>
+              <li>GitHub Actions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section section--dark">
+      <div class="container">
+        <h2 class="section__title"><span class="accent-bar"></span>Projects</h2>
+        <div class="projects__grid">
+          <div class="project-card">
+            <div class="project-card__header">
+              <h3>Project in Data-Intensive</h3>
+            </div>
+            <div class="project-card__body">
+              <p>ML experiments, tracking (MLflow), and reporting pipeline for data-intensive applications.</p>
+            </div>
+            <div class="project-card__footer">
+              <a class="btn btn--small btn--link" href="https://github.com/Ru-Na8/Project_in_data_intensive" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                </svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-card__header">
+              <h3>OOP Labs (Java)</h3>
+            </div>
+            <div class="project-card__body">
+              <p>Object-oriented programming exercises including dice game, unit tests, and design patterns.</p>
+            </div>
+            <div class="project-card__footer">
+              <a class="btn btn--small btn--link" href="https://github.com/Ru-Na8/a01-labs" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                </svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-card__header">
+              <h3>Parallel & Distributed Computing</h3>
+            </div>
+            <div class="project-card__body">
+              <p>High-performance computing with C++ and CUDA, including benchmarks and optimization techniques.</p>
+            </div>
+            <div class="project-card__footer">
+              <a class="btn btn--small btn--link" href="https://github.com/Ru-Na8/Parallel_and_Distributed_Computing" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                </svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-card__header">
+              <h3>VRG Arena (Lean Startup)</h3>
+            </div>
+            <div class="project-card__body">
+              <p>VR gaming arena concept site with pitch deck, business plan, and presentation materials.</p>
+            </div>
+            <div class="project-card__footer">
+              <a class="btn btn--small btn--link" href="https://github.com/Ru-Na8/Lean_Startup-" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                </svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CV SECTION -->
+    <section id="cv" class="section">
+      <div class="container">
+        <h2 class="section__title"><span class="accent-bar"></span>CV / Resume</h2>
+
+        <div class="cv__wrapper">
+          <!-- Professional Summary -->
+          <div class="cv__section">
+            <h3 class="cv__section-title">Professional Summary</h3>
+            <p class="cv__text">
+              Results-driven Software Engineering student (MSc in Software Engineering) with hands-on experience in building scalable web applications, data-intensive systems, and high-performance computing solutions. Proficient in modern full-stack development with expertise in Python, JavaScript/TypeScript, and Vue.js. Fluent in Swedish, English, and Arabic.
+            </p>
+          </div>
+
+          <!-- Education -->
+          <div class="cv__section">
+            <h3 class="cv__section-title">Education</h3>
+            <div class="cv__item">
+              <div class="cv__item-header">
+                <h4>Master of Science (MSc) in Software Engineering</h4>
+                <span class="cv__date">2021 - Present</span>
+              </div>
+              <p class="cv__subtitle">Civilingenjör i Mjukvaruteknik | Linnaeus University, Kalmar</p>
+              <p class="cv__description">Relevant coursework: Data-Intensive Systems, Parallel & Distributed Computing, Object-Oriented Programming, Machine Learning Operations, Web Development</p>
+            </div>
+            <div class="cv__item">
+              <div class="cv__item-header">
+                <h4>Technology Program</h4>
+                <span class="cv__date">2017 - 2020</span>
+              </div>
+              <p class="cv__subtitle">Lars Kagg School, Kalmar</p>
+            </div>
+          </div>
+
+          <!-- Academic Coursework -->
+          <div class="cv__section">
+            <h3 class="cv__section-title">Academic Coursework</h3>
+            <div class="cv__coursework">
+              <div class="cv__year-group">
+                <h4 class="cv__year-title">Year 5 (Master's Thesis) | 2025 - 2026</h4>
+                <div class="cv__courses">
+                  <span class="cv__course">Information Visualization</span>
+                  <span class="cv__course">Data Mining</span>
+                  <span class="cv__course">Project in Visualization & Data Analysis</span>
+                  <span class="cv__course">Advanced Information Visualization</span>
+                  <span class="cv__course">Scientific Methods in Computer Engineering</span>
+                  <span class="cv__course">Master's Thesis (30 hp)</span>
+                </div>
+              </div>
+              <div class="cv__year-group">
+                <h4 class="cv__year-title">Year 4 (Advanced Level) | 2024 - 2025</h4>
+                <div class="cv__courses">
+                  <span class="cv__course">Algorithms & Advanced Data Structures</span>
+                  <span class="cv__course">Reinforcement Learning</span>
+                  <span class="cv__course">Project in Data-Intensive Systems</span>
+                  <span class="cv__course">Deep Machine Learning</span>
+                  <span class="cv__course">Lean Startup</span>
+                  <span class="cv__course">System Modeling & Simulation</span>
+                  <span class="cv__course">Code Transformation & Interpretation</span>
+                  <span class="cv__course">Project in Model-Driven Development</span>
+                  <span class="cv__course">Parallel & Distributed Computing</span>
+                </div>
+              </div>
+              <div class="cv__year-group">
+                <h4 class="cv__year-title">Year 3 | 2023 - 2024</h4>
+                <div class="cv__courses">
+                  <span class="cv__course">Electricity & Magnetism</span>
+                  <span class="cv__course">Software Architecture</span>
+                  <span class="cv__course">Computer Graphics</span>
+                  <span class="cv__course">Computer Networks</span>
+                  <span class="cv__course">Industrial Economics</span>
+                  <span class="cv__course">Scientific Methods</span>
+                  <span class="cv__course">Computer Security</span>
+                  <span class="cv__course">Bachelor's Thesis (15 hp)</span>
+                </div>
+              </div>
+              <div class="cv__year-group">
+                <h4 class="cv__year-title">Year 2 | 2022 - 2023</h4>
+                <div class="cv__courses">
+                  <span class="cv__course">Object-Oriented Programming</span>
+                  <span class="cv__course">Multivariable Calculus</span>
+                  <span class="cv__course">Technical Communication</span>
+                  <span class="cv__course">Computer Architecture</span>
+                  <span class="cv__course">Development Project</span>
+                  <span class="cv__course">Sustainable Development</span>
+                  <span class="cv__course">Signals & Systems</span>
+                  <span class="cv__course">Introduction to Machine Learning</span>
+                  <span class="cv__course">Numerical Methods</span>
+                </div>
+              </div>
+              <div class="cv__year-group">
+                <h4 class="cv__year-title">Year 1 | 2021 - 2022</h4>
+                <div class="cv__courses">
+                  <span class="cv__course">Linear Algebra</span>
+                  <span class="cv__course">Introductory Programming</span>
+                  <span class="cv__course">Discrete Mathematics</span>
+                  <span class="cv__course">Programming & Data Structures</span>
+                  <span class="cv__course">Single Variable Calculus</span>
+                  <span class="cv__course">Databases & Data Modeling</span>
+                  <span class="cv__course">Applied Probability & Statistics</span>
+                  <span class="cv__course">Mechanics</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Technical Skills -->
+          <div class="cv__section">
+            <h3 class="cv__section-title">Technical Skills</h3>
+            <div class="cv__skills-grid">
+              <div class="cv__skill-category">
+                <h5>Languages</h5>
+                <p>Python, Java, JavaScript, TypeScript, C++, Go (Basic), SQL</p>
+              </div>
+              <div class="cv__skill-category">
+                <h5>Frameworks & Libraries</h5>
+                <p>Vue.js, Nuxt.js, FastAPI, MLflow, NumPy, Pandas</p>
+              </div>
+              <div class="cv__skill-category">
+                <h5>Tools & Technologies</h5>
+                <p>Git, GitHub Actions, VS Code, IntelliJ IDEA, CUDA</p>
+              </div>
+              <div class="cv__skill-category">
+                <h5>Core Competencies</h5>
+                <p>Full-Stack Development, Backend Systems, Data Analysis, API Development, CI/CD, Performance Optimization</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Work Experience -->
+          <div class="cv__section">
+            <h3 class="cv__section-title">Work Experience</h3>
+            <div class="cv__item">
+              <div class="cv__item-header">
+                <h4>Summer Staff - Healthcare & Elderly Care</h4>
+                <span class="cv__date">2018 - 2025</span>
+              </div>
+              <p class="cv__subtitle">Various facilities, Kalmar, Sweden</p>
+              <ul class="cv__list">
+                <li>Provided compassionate care and support to elderly residents in healthcare facilities</li>
+                <li>Demonstrated strong interpersonal skills and ability to work effectively in team environments</li>
+                <li>Managed multiple responsibilities with attention to detail and reliability</li>
+              </ul>
+              <p class="cv__details">
+                <em>Facilities: Ingelstorpsvägen (2025), Vänskapens väg & Jungmansgården (2024), Djurängens Hemtjänst (2020-2023), Liljans Vård- och Omsorgsboende (2018)</em>
+              </p>
+            </div>
+          </div>
+
+          <!-- Languages -->
+          <div class="cv__section">
+            <h3 class="cv__section-title">Languages</h3>
+            <div class="cv__languages">
+              <span class="cv__language"><strong>Swedish:</strong> Fluent</span>
+              <span class="cv__language"><strong>English:</strong> Fluent</span>
+              <span class="cv__language"><strong>Arabic:</strong> Native</span>
+            </div>
+          </div>
+
+          <!-- Download Button -->
+          <div class="cv__download">
+            <a class="btn btn--primary btn--large" href="Rula_Nayf_CV.pdf" download>
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
+                <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
+              </svg>
+              Download CV (PDF)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section__title"><span class="accent-bar"></span>Contact</h2>
+        <div class="contact__wrapper">
+          <div class="contact__info">
+            <p class="contact__text">Want to collaborate or just say hej? Drop me a line and let's build something amazing together.</p>
+            <div class="contact__buttons">
+              <a class="btn btn--primary" href="mailto:roulanayef98@gmail.com">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z"/>
+                </svg>
+                Email
+              </a>
+              <a class="btn btn--secondary" href="https://github.com/Ru-Na8" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                </svg>
+                GitHub
+              </a>
+              <a class="btn btn--secondary" href="https://www.linkedin.com/in/roula-nayef-91449a387" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+                </svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+          <form class="contact__form" onsubmit="event.preventDefault(); alert('Thanks! I will get back to you.');">
+            <div class="form__group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form__group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="btn btn--primary btn--full" type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>&copy; <span id="year"></span> Rula Nayf &mdash; Built with HTML/CSS/JS</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
